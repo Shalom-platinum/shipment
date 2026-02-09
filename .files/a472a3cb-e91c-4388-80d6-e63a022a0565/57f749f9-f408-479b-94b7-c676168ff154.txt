@@ -1,0 +1,5 @@
+1. **cargo_ship_operations_manual.pdf** — page(s) 5 (similarity: 0.79)
+2. **cargo_ship_operations_manual.pdf** — page(s) 2 (similarity: 0.49)
+3. **cargo_ship_operations_manual.pdf** — page(s) 6 (similarity: 0.47)
+4. **cargo_ship_operations_manual.pdf** — page(s) 3 (similarity: 0.43)
+5. **cargo_ship_operations_manual.pdf** — page(s) 1 (similarity: 0.41)

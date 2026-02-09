@@ -1,0 +1,23 @@
+# Semantic Kernel with Ollama connector (Microsoft Agent Framework)
+semantic-kernel[ollama]
+
+# Ollama Python client (also used for embeddings)
+ollama
+
+# PDF processing
+PyMuPDF
+
+# Text chunking
+langchain-text-splitters
+
+# SQL Server connectivity
+pyodbc
+
+# Chat UI
+chainlit
+
+# Environment variables
+python-dotenv
+
+# Async support
+httpx
